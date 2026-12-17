@@ -1,0 +1,11 @@
+{
+  "_help": "Model ids must be ones YOUR key can use: run python tools/list_models.py, then python tools/check_models.py. examine MUST differ from implement. Fill prices (USD per million tokens) only if you know them; leave empty on a free tier.",
+  "stages": {
+    "discovery": {"harness": "llm-direct", "model": "gemini-3.5-flash-lite", "fallback": "gemini-3.5-flash"},
+    "analyse":   {"harness": "llm-direct", "model": "gemini-3.5-flash", "fallback": "gemini-3.5-flash-lite"},
+    "plan":      {"harness": "llm-direct", "model": "gemini-3.5-flash-lite", "fallback": "gemini-3.5-flash"},
+    "implement": {"harness": "llm-direct", "model": "gemini-3.5-flash", "fallback": "gemini-3.5-flash-lite"},
+    "examine":   {"harness": "llm-direct", "model": "gemini-3.5-flash-lite", "fallback": "gemini-3.5-flash"}
+  },
+  "prices_usd_per_mtok": {}
+}

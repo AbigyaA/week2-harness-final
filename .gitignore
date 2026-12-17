@@ -1,0 +1,7 @@
+.env
+data/
+logs/
+conversations/
+__pycache__/
+work/
+KILL
